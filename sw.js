@@ -1,8 +1,8 @@
 
-const CACHE = "sports-timer:/sports-timer/:9bd96e92b33e9003";
+const CACHE = "sports-timer:/sports-timer/:8e66ae59979142e9";
 const PREFIX = "sports-timer:/sports-timer/:";
 const BASE = "/sports-timer/";
-const ASSETS = ["/sports-timer/","/sports-timer/assets/index-DSK0Ym7S.css","/sports-timer/assets/index-DV1OZsYn.js","/sports-timer/favicon.svg","/sports-timer/icon-192.png","/sports-timer/icon-512.png","/sports-timer/manifest.webmanifest","/sports-timer/robots.txt"];
+const ASSETS = ["/sports-timer/","/sports-timer/assets/index-CFqlvxO3.css","/sports-timer/assets/index-CHK9k6xv.js","/sports-timer/favicon.svg","/sports-timer/icon-192.png","/sports-timer/icon-512.png","/sports-timer/manifest.webmanifest","/sports-timer/robots.txt"];
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     try { const cache = await caches.open(CACHE); await cache.addAll(ASSETS); }
