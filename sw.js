@@ -1,11 +1,29 @@
 
-const CACHE = "sports-timer:/sports-timer/:8e66ae59979142e9";
+const CACHE = "sports-timer:/sports-timer/:6a62a6b9621709f5";
 const PREFIX = "sports-timer:/sports-timer/:";
+const VERSION = "6a62a6b9621709f5";
 const BASE = "/sports-timer/";
 const ASSETS = ["/sports-timer/","/sports-timer/assets/index-CFqlvxO3.css","/sports-timer/assets/index-CHK9k6xv.js","/sports-timer/favicon.svg","/sports-timer/icon-192.png","/sports-timer/icon-512.png","/sports-timer/manifest.webmanifest","/sports-timer/robots.txt"];
+const freshUrl = asset => {
+  const suffix = asset === BASE ? 'index.html' : asset.slice(BASE.length);
+  const path = BASE + '%' + suffix.charCodeAt(0).toString(16).padStart(2, '0') + suffix.slice(1);
+  const url = new URL(path, self.location.origin);
+  url.searchParams.set('__sports_timer_release', VERSION);
+  return url.href;
+};
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
-    try { const cache = await caches.open(CACHE); await cache.addAll(ASSETS); }
+    const cache = await caches.open(CACHE);
+    try {
+      // Encoded paths bypass an older active worker's exact-path cache handler while
+      // still resolving to the same static files on GitHub Pages.
+      const responses = await Promise.all(ASSETS.map(async asset => {
+        const response = await fetch(freshUrl(asset), { cache: 'reload' });
+        if (!response.ok) throw new Error('Could not fetch release asset: ' + asset);
+        return [asset, response];
+      }));
+      await Promise.all(responses.map(([asset, response]) => cache.put(asset, response)));
+    }
     catch (error) { await caches.delete(CACHE); throw error; }
   })());
 });
