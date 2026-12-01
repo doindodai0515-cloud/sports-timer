@@ -1,9 +1,9 @@
 
-const CACHE = "sports-timer:/sports-timer/:6a62a6b9621709f5";
+const CACHE = "sports-timer:/sports-timer/:a03ebd96ddc236cd";
 const PREFIX = "sports-timer:/sports-timer/:";
-const VERSION = "6a62a6b9621709f5";
+const VERSION = "a03ebd96ddc236cd";
 const BASE = "/sports-timer/";
-const ASSETS = ["/sports-timer/","/sports-timer/assets/index-CFqlvxO3.css","/sports-timer/assets/index-CHK9k6xv.js","/sports-timer/favicon.svg","/sports-timer/icon-192.png","/sports-timer/icon-512.png","/sports-timer/manifest.webmanifest","/sports-timer/robots.txt"];
+const ASSETS = ["/sports-timer/","/sports-timer/assets/index-CCJljK0Y.css","/sports-timer/assets/index-Cw8T5SSs.js","/sports-timer/favicon.svg","/sports-timer/icon-192.png","/sports-timer/icon-512.png","/sports-timer/manifest.webmanifest","/sports-timer/robots.txt"];
 const freshUrl = asset => {
   const suffix = asset === BASE ? 'index.html' : asset.slice(BASE.length);
   const path = BASE + '%' + suffix.charCodeAt(0).toString(16).padStart(2, '0') + suffix.slice(1);
