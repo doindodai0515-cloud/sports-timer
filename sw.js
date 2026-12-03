@@ -1,9 +1,9 @@
 
-const CACHE = "sports-timer:/sports-timer/:68bbbb1e1b5d8557";
+const CACHE = "sports-timer:/sports-timer/:8bf2fdae77c8e55c";
 const PREFIX = "sports-timer:/sports-timer/:";
-const VERSION = "68bbbb1e1b5d8557";
+const VERSION = "8bf2fdae77c8e55c";
 const BASE = "/sports-timer/";
-const ASSETS = ["/sports-timer/","/sports-timer/assets/index-BC4FZliR.css","/sports-timer/assets/index-CjzA_4pS.js","/sports-timer/audio/CREDITS.txt","/sports-timer/audio/boxing-bell-final-strike.wav","/sports-timer/audio/boxing-gong-round-end-candidate.wav","/sports-timer/audio/original-boxing-bell-benboncan.wav","/sports-timer/audio/original-boxing-gong.wav","/sports-timer/audio/original-clapper.wav","/sports-timer/audio/original-fog-horn.wav","/sports-timer/audio/original-simple-clap.mp3","/sports-timer/audio/otologic/CREDITS.txt","/sports-timer/audio/otologic/countdown06-1.mp3","/sports-timer/favicon.svg","/sports-timer/icon-192.png","/sports-timer/icon-512.png","/sports-timer/manifest.webmanifest","/sports-timer/robots.txt"];
+const ASSETS = ["/sports-timer/","/sports-timer/assets/index-BCR39nB6.js","/sports-timer/assets/index-DV8M5Rcq.css","/sports-timer/audio/CREDITS.txt","/sports-timer/audio/boxing-bell-final-strike.wav","/sports-timer/audio/boxing-gong-round-end-candidate.wav","/sports-timer/audio/original-boxing-bell-benboncan.wav","/sports-timer/audio/original-boxing-gong.wav","/sports-timer/audio/original-clapper.wav","/sports-timer/audio/original-fog-horn.wav","/sports-timer/audio/original-simple-clap.mp3","/sports-timer/audio/otologic/CREDITS.txt","/sports-timer/audio/otologic/countdown06-1.mp3","/sports-timer/favicon.svg","/sports-timer/icon-192.png","/sports-timer/icon-512.png","/sports-timer/manifest.webmanifest","/sports-timer/robots.txt"];
 const withAudioRange = async (response, range) => {
   const type = response.headers.get('Content-Type') || '';
   if (!type.startsWith('audio/') || response.status !== 200) return response;
