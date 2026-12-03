@@ -1,0 +1,35 @@
+SPORTS TIMER — 採用音源の出典・ライセンス
+
+Joseph SARDIN / BigSoundBank.com — CC0（無償）
+https://bigsoundbank.com/licenses.html
+Boxing bell #1: https://bigsoundbank.com/boxing-bell-1-s1926.html
+Gas fog horn #2: https://bigsoundbank.com/gas-fog-horn-2-s1049.html
+Drumsticks #4: https://bigsoundbank.com/drumsticks-4-s1970.html
+original-boxing-gong.wav / original-fog-horn.wav / original-clapper.wav:
+添付された原本をバイト単位で保持。ファイル加工なし。
+boxing-gong-round-end-candidate.wav:
+原本の強い1打（約0.50秒位置）を切り出し、+7半音、tempo 1.0で0.80秒に加工した試聴候補。末尾0.25秒を短くフェード。原本は変更しない。
+original-fog-horn.wav / original-clapper.wav の通知再生:
+原本ファイルはバイト単位で保持。通知時はホーン1.70秒、拍子木0.18秒の範囲だけを再生し、保存済みの再生回数・間隔を適用する。原音の音程・速度は変更しない。
+連打・グループは原音の再生回数・間隔・再生範囲のみで構成。
+
+Benboncan — Boxing Bell.wav / Freesound 66951
+https://freesound.org/people/Benboncan/sounds/66951/
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+original-boxing-bell-benboncan.wav はユーザー添付原本そのもの。SHA-256: d8ba88de1fcf7af8dfacd31d2afe62f58009ffe9a2d64cf6dd1f3c1738ccdebd
+boxing-bell-final-strike.wav は、原本の3打目を含む約0.52秒位置から末尾までのPCMサンプルをそのまま抜粋した再生用ファイル。サンプルレート・チャンネル数・ビット深度・音程・再生速度・音量・音質は変更せず、フェードも行わない。原本は別ファイルで保持。
+通知時は再生用の1打を、初期値3回・間隔2.5秒で再生。回数と間隔は設定画面から変更可能。
+
+Simple Clap — LordMelchior / Freesound 213919
+https://freesound.org/people/LordMelchior/sounds/213919/
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+original-simple-clap.mp3 は添付MP3を未加工で保持。
+
+Countdown06-1 — OtoLogic (otologic.jp)
+https://otologic.jp/free/se/countdown01.html
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.ja
+otologic/countdown06-1.mp3 は添付MP3を未加工で保持。
+短音・長音は原MP3の再生位置・停止時刻のみで選択。速度変更なし。
+
+電子通知音: 旧保存データとの互換性のため内部に維持。新しい音源選択には表示しない。アプリ内生成、第三者素材不使用。
+すべて端末内再生。使用時に外部サイトから取得しない。

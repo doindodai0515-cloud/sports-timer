@@ -1,0 +1,9 @@
+Countdown06-1 — OtoLogic (otologic.jp)
+Source: https://otologic.jp/free/se/countdown01.html
+License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+The attached countdown06-1.mp3 remains byte-for-byte unchanged.
+SHA-256: b6632cc5bbcb96caf88414b18de213f323bdade16675c7886d03155dc0de9181
+Native HTML Audio keeps playbackRate at 1.0.
+Short: seek 0.10 s, duration 0.25 s.
+Long: seek 2.14 s, duration 1.35 s.
+No other candidate MP3s are bundled.
